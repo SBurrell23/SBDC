@@ -238,10 +238,10 @@ window.PROJECTS = [
     name: 'Password Party Game',
     slug: 'password_party',
     icon: 'fa-key',
-    url: 'https://sburrell23.github.io/PasswordPartyGame/',
+    url: 'https://password-party.sburrell23.workers.dev/',
     repo: 'https://github.com/SBurrell23/PasswordPartyGame',
-    desc: 'A peer-to-peer party game in the spirit of Password — feed your teammates one-word clues and race to land the secret answer.',
-    tags: ['JavaScript', 'WebRTC / P2P', 'Party']
+    desc: 'A real-time party game in the spirit of Password — feed your teammates one-word clues and race to land the secret answer.',
+    tags: ['JavaScript', 'Cloudflare Workers', 'Party']
   },
   {
     name: 'The Shootout',
