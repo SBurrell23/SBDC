@@ -65,6 +65,15 @@ window.PROJECTS = [
     tags: ['Three.js', 'RPG', 'Skilling']
   },
   {
+    name: 'Hearthscape',
+    slug: 'hearthscape',
+    icon: 'fa-fire',
+    url: 'https://sburrell23.github.io/hearthscape/',
+    repo: 'https://github.com/SBurrell23/hearthscape',
+    desc: 'A cosy isometric adventure across seven lands. Gather, craft, trade, pick pockets and fight your way through elves, goblins and giants to take the fire back from a very bad king. Every model, tune and story line made for it.',
+    tags: ['Three.js', 'Adventure', 'RPG']
+  },
+  {
     name: 'Ixora',
     slug: 'ixora',
     icon: 'fa-meteor',
