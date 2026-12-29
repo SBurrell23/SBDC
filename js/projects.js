@@ -56,15 +56,6 @@ window.PROJECTS = [
     tags: ['Three.js', 'P2P Multiplayer', 'Trading']
   },
   {
-    name: 'Hearthmoor',
-    slug: 'hearthmoor',
-    icon: 'fa-shield-alt',
-    url: 'https://sburrell23.github.io/Hearthmoor/',
-    repo: 'https://github.com/SBurrell23/Hearthmoor',
-    desc: 'A single-player medieval RPG where every skill is its own minigame. Fish, smith, hunt and fight across thirteen lands, follow the questline, buy a home, and work your way up to the dragons. Low-poly models built in Blender.',
-    tags: ['Three.js', 'RPG', 'Skilling']
-  },
-  {
     name: 'Hearthscape',
     slug: 'hearthscape',
     icon: 'fa-fire',
