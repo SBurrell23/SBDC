@@ -65,15 +65,6 @@ window.PROJECTS = [
     tags: ['Three.js', 'Adventure', 'RPG']
   },
   {
-    name: 'Ixora',
-    slug: 'ixora',
-    icon: 'fa-meteor',
-    url: 'https://sburrell23.github.io/ixora/',
-    repo: 'https://github.com/SBurrell23/ixora',
-    desc: 'A single-player 3D survival game. Crash-land in an alien jungle, train twelve skills, and work up a tech tree across seven zones until you can build a ship and leave. Four to five hours, start to lift-off.',
-    tags: ['Three.js', 'Survival', 'Skilling']
-  },
-  {
     name: 'Hexlings',
     slug: 'hexlings',
     icon: 'fa-dragon',
