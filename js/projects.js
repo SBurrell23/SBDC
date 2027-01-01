@@ -70,8 +70,8 @@ window.PROJECTS = [
     icon: 'fa-dragon',
     url: 'https://sburrell23.github.io/Hexlings/',
     repo: 'https://github.com/SBurrell23/Hexlings',
-    desc: 'A creature-collecting RPG in a storybook open world, and a work in progress. Wander three big zones, befriend over a hundred hexlings across nine elements, and take them into turn-based battles. Every model made for it in Blender. Best on a laptop or desktop.',
-    tags: ['Three.js', 'Creature Collector', 'Demo']
+    desc: 'A creature-collecting RPG in a storybook open world, and a work in progress. Wander 17 open zones, befriend 150 hexlings across nine elements, and take them into turn-based battles. Every model made for it in Blender. Best on a laptop or desktop.',
+    tags: ['Three.js', 'Creature Collector', 'Open World']
   },
   {
     name: 'Bridge To Eternity',
